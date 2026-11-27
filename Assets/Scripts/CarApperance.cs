@@ -68,7 +68,7 @@ public class CarApperance : MonoBehaviour
 
     }
 
-    /*private void LateUpdate()
+    private void LateUpdate()
     {
         if (!regoSet)
         {
@@ -79,5 +79,5 @@ public class CarApperance : MonoBehaviour
 
         Leaderboard.SetPosition(carRego, checkPoint.lap, checkPoint.checkPoint);
     }
-    */
+    
 }
